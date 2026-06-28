@@ -1,0 +1,15 @@
+[package]
+name = "searchduel"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+regex = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+rand = { workspace = true }
+
+[[bench]]
+name = "searchduel_bench"
+harness = false

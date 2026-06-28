@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = [
+    "challenges/01-wordfreq",
+    "challenges/02-allocmania",
+    "challenges/03-searchduel",
+    "challenges/04-axum-hotpath",
+]
+
+[workspace.dependencies]
+criterion = { version = "0.8.2", features = ["html_reports"] }
+rand = "0.10.1"
+regex = "1"
+
+[profile.release]
+debug = true          # Keep DWARF symbols for profiling
+strip = false         # Don't strip — need symbols for flame graphs
+
+[profile.bench]
+inherits = "release"
+debug = true

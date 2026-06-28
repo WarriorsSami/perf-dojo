@@ -1,0 +1,21 @@
+[package]
+name = "allocmania"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[dev-dependencies]
+criterion = { workspace = true }
+rand = { workspace = true }
+
+[features]
+dhat-heap = ["dhat"]
+
+[dependencies.dhat]
+version = "0.3"
+optional = true
+
+[[bench]]
+name = "allocmania_bench"
+harness = false
